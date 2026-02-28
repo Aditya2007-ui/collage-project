@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background-color: #f4f7f6; display: flex; justify-content: center; padding-top: 50px; }
+        .card { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 350px; }
+        h2 { color: #333; text-align: center; }
+        input, select { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+        input[type="submit"] { background-color: #28a745; color: white; border: none; cursor: pointer; font-weight: bold; }
+        input[type="submit"]:hover { background-color: #218838; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Student Portal</h2>
+        <form action="RegisterServlet" method="post">
+            <label>Full Name</label>
+            <input type="text" name="studentName" placeholder="Enter Name" required>
+            
+            <label>Email Address</label>
+            <input type="email" name="studentEmail" placeholder="Enter Email" required>
+            
+            <label>Select Course</label>
+            <select name="course">
+                <option>Java Full Stack</option>
+                <option>Python Data Science</option>
+                <option>Cloud Computing</option>
+                <option>Software Testing</option>
+            </select>
+            
+            <input type="submit" value="Complete Registration">
+        </form>
+    </div>
+</body>
+</html>
